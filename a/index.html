@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Level-up Gamer </title>
+</head>
+ <div class="wrapper">
+    <nav class="nav">
+        <div class="nav-logo">
+            
+            <div class="icon-level"><img src="Level-Up.png" alt=""></div>
+        </div>
+
+        <div class="nav-button">
+            <button class="btn white-btn" id="loginBtn" onclick="login()">Iniciar Sesión</button>
+            <button class="btn" id="registrarBtn" onclick="register()">Registrarse</button>
+        </div>
+          <div class="nav-menu-btn">
+        <i class="bx bx-menu" onclick="myMenuFunction()"></i>
+      </div>
+     
+    </nav>
+
+<!----------------------------- Form box ----------------------------------->    
+    <div class="form-box">
+        
+        <!------------------- login -------------------------->
+
+        <div class="login-container" id="login">
+            <div class="top">
+                <span>No tienes una cuenta? <a href="#" onclick="register()">Creala!</a></span>
+                <header>Ingresar </header>
+            </div>
+            <div class="input-box">
+                <input type="text" class="input-field" placeholder="Username or Email">
+                <i class="bx bx-user"></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" class="input-field" placeholder="Ingresar Contraseña">
+                <i class="bx bx-lock-alt"></i>
+            </div>
+            <div class="input-box">
+                <input type="button" id="IngresarBtn" class="submit" value="Ingresar" onclick="window.location.href='catalogo.html'">
+
+            </div>
+            <div class="two-col">
+                <div class="one">
+                    <input type="checkbox" id="login-check">
+                    <label for="login-check"> Recordarme</label>
+                </div>
+
+                <div class="two">
+                    <label><a href="#">Olvidaste tú contraseña?</a></label>
+                </div>
+            </div>
+        </div>
+
+        <!------------------- registro -------------------------->
+        <div class="registrar-container" id="registrar">
+            <div class="top">
+                <span>Tienes una cuenta? <a href="#" onclick="login()">Ingresa!</a></span>
+                <header>Sign Up</header>
+      
+            </div>
+            <div class="two-forms">
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="Nombre">
+                    <i class="bx bx-user"></i>
+                </div>
+                <div class="input-box">
+                    <input type="text" class="input-field" placeholder="Apellido">
+                    <i class="bx bx-user"></i>
+                </div>
+            </div>
+            <div class="input-box">
+                <input type="text" class="input-field" placeholder="Email">
+                <i class="bx bx-envelope"></i>
+            </div>
+            <div class="input-box">
+                <input type="password" class="input-field" placeholder="Contraseña">
+                <i class="bx bx-lock-alt"></i>
+
+            </div class="input-box">
+             <input type="date" class="input-field" id="dob" placeholder="Fecha de nacimiento" required>
+             <i class="bx bx-calendar"></i>
+
+            <div>
+
+            </div>
+            <div class="input-box">
+                <input type="submit" class="submit" value="Registrar" onclick="window.location.href='catalogo.html'">
+            </div>
+            <div class="two-col">
+                <div class="one">
+                    <input type="checkbox" id="register-check">
+                    <label for="register-check"> Recordarme</label>
+                </div>
+                <div class="two">
+                    <label><a href="#">Terminos y condiciones</a></label>
+                </div>
+                <div>
+                    
+
+                </div>
+              
+            </div>
+        </div>
+    </div>
+</div>   
+
+
+<script>
+   
+   function myMenuFunction() {
+    var i = document.getElementById("navMenu");
+
+    if(i.className === "nav-menu") {
+        i.className += " responsive";
+    } else {
+        i.className = "nav-menu";
+    }
+   }
+ 
+</script>
+
+<script>
+
+    var a = document.getElementById("loginBtn");
+    var b = document.getElementById("registrarBtn");
+    var x = document.getElementById("login");
+    var y = document.getElementById("registrar");
+
+    function login() {
+        x.style.left = "4px";
+        y.style.right = "-520px";
+        a.className += " white-btn";
+        b.className = "btn";
+        x.style.opacity = 1;
+        y.style.opacity = 0;
+    }
+
+    function register() {
+        x.style.left = "-510px";
+        y.style.right = "5px";
+        a.className = "btn";
+        b.className += " white-btn";
+        x.style.opacity = 0;
+        y.style.opacity = 1;
+    }
+
+</script>
+<script src="function.js"></script>
+<script src="funtions.js"></script>
+<footer>
+    <p>© 2025 Level-UP Gamer</p>
+    <p>Síguenos en:<a href="https://www.facebook.com/mikeohearnofficialpage/?locale=es_LA" target="_blank"></a></p>
+    
+<a href="https://www.facebook.com/mikeohearnofficialpage/?locale=es_LA" target="_blank">Facebook</a>
+<a href="https://www.instagram.com/mikeohearn/" target="_blank">Instagram<i class="fab fa-instagram fa-2x"></i></a>
+<a href="https://wa.me/56912345678" target="_blank">Whatsapp<i class="fab fa-whatsapp fa-2x"></i></a>
+
+  </footer>
+
+</body>
+</html>
